@@ -1,0 +1,6 @@
+projectKey=Devopscie2
+serverUrl=http://localhost:9000
+serverVersion=26.12.0.136340
+dashboardUrl=http://localhost:9000/dashboard?id=Devopscie2
+ceTaskId=58a78612-91c5-4836-87d9-d042b711947b
+ceTaskUrl=http://localhost:9000/api/ce/task?id=58a78612-91c5-4836-87d9-d042b711947b
